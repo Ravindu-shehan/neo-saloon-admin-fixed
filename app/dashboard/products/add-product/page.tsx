@@ -1,5 +1,6 @@
 "use client";
 
+import AltNamesField from "@/components/alt-names-field";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -258,6 +259,14 @@ export default function AddProductPage() {
                         <p className="text-sm text-muted-foreground">
                             Add the brand and product model information.
                         </p>
+                    </div>
+
+                    <div className="flex flex-col gap-2 sm:col-span-2 bg-red-700">
+                        <Label htmlFor="altNames">Alternative Names</Label>
+                        <AltNamesField
+                                  className="min-h-[120px] resize-y"
+                                  altNames={altNames}
+                                  setAltNames={setAltNames} />
                     </div>
 
                     <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
