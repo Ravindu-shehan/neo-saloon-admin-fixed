@@ -15,7 +15,7 @@ export async function uploadMedia(file: MediaInput): Promise<string> {
         return file.id as string;
     }
 
-    const formData = new FormData()
+    const formData = new FormData()                 
 
     formData.append("file", file.file as File)
 
